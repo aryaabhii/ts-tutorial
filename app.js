@@ -1,6 +1,10 @@
 "use strict";
-function greet(name) {
-    return `Hello, ${name}!`;
+// first code
+function greet(msg) {
+    return `Hello, ${msg}!`;
 }
 const message = greet("World");
-console.log(message);
+var htmlClass = document.getElementsByClassName('head')[0];
+if (htmlClass) {
+    htmlClass.append(message);
+}

@@ -1,6 +1,11 @@
-function greet(name: string): string {
-  return `Hello, ${name}!`;
+// first code
+function greet(msg: string): string {
+  return `Hello, ${msg}!`;
 }
 
 const message: string = greet("World");
-console.log(message);
+
+var htmlClass = document.getElementsByClassName('head')[0] as HTMLElement;
+if (htmlClass) {
+  htmlClass.append(message);
+}
